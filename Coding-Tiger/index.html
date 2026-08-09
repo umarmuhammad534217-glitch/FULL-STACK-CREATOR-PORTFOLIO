@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+      Coding Tiger Portfolio Website | HTML , CSS , JavaScript , Phosphor Icons.
+    </title>
+    
+    <!-- Phosphor Icons CDN (For menu and social icons) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <link rel="shortcut icon" href="assets/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="assets/style_002.css">
+    <link rel="stylesheet" href="assets/home.css">
+    <link rel="stylesheet" href="assets/services.css">
+    <link rel="stylesheet" href="assets/about.css">
+    <link rel="stylesheet" href="assets/projects.css">
+    <link rel="stylesheet" href="assets/contact.css">
+    <link rel="stylesheet" type="text/css" href="assets/style.css">
+    <link rel="stylesheet" type="text/css" href="assets/toastify.min.css">
+  </head>
+  <body>
+    <div class="main-container">
+      <header>
+        <div class="brand-info">
+          <img src="assets/logo.png" alt="Coding Tiger" loading="lazy" title="Coding Tiger">
+          <h2>Portfolio</h2>
+        </div>
+
+        <div class="menu-area">
+          <input type="checkbox" id="menu-toggle" hidden="">
+
+          <label for="menu-toggle" class="menu-icon">
+            <i class="ph ph-list"></i>
+          </label>
+
+          <label for="menu-toggle" id="overlay"></label>
+
+          <nav>
+            <a href="#" style="--i: 1" data-tab="home" class="navlink active">Home</a>
+            <a href="#" style="--i: 2" data-tab="services" class="navlink">Services</a>
+            <a href="#" style="--i: 2" data-tab="about" class="navlink">About</a>
+            <a href="#" style="--i: 3" data-tab="projects" class="navlink">Projects</a>
+            <a href="#" style="--i: 4" data-tab="contact" class="navlink">Contact</a>
+          </nav>
+        </div>
+      </header>
+
+      <section id="home" class="content active">
+        <div class="details">
+          <h2><span>Coding</span> Tiger</h2>
+          <h3>
+            I`m
+            <span id="typing-span">Developer</span>
+          </h3>
+          <p>
+            Hi, I’m Muhammad Umar, the creator of Coding Tiger — a platform
+            where I share practical coding tutorials, real-world projects, and
+            developer tips to help you master web development.
+          </p>
+          <div class="bottom">
+            <a href="https://drive.google.com/uc?export=download&amp;id=19GYW2cDW0qq-Yx3IgDL-3Fp6JPeZIJ-z" target="_blank" rel="noopener noreferrer" download=""><button class="btn">Download CV</button></a>
+            <div class="social-icons">
+              <a href="https://www.linkedin.com/in/coding-tiger/">
+                <i class="ph ph-linkedin-logo"></i>
+              </a>
+              <a href="https://www.youtube.com/@codingtigertech">
+                <i class="ph ph-youtube-logo"></i>
+              </a>
+              <a href="https://github.com/coding-tiger-aditya-jawanjal">
+                <i class="ph ph-github-logo"></i>
+              </a>
+              <a href="https://github.com/coding-tiger-aditya-jawanjal">
+                <i class="ph ph-instagram-logo"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="img-container">
+          <img src="assets/profile.jpg" alt="Profile Picture" title="Profile Picture" loading="lazy">
+        </div>
+      </section>
+
+      <section id="services" class="content">
+        <h2>My <span>Services</span></h2>
+        <div class="service-list">
+          <div class="box">
+              <div class="head-icons">
+                <i class="ph ph-code"></i>
+
+                <span>
+                  <i class="ph ph-arrow-down-right"></i>
+                </span>
+              </div>
+
+              <h3>Website Development</h3>
+              <span id="spacer"></span>
+              <p>
+                I build responsive and modern websites using the latest 
+technologies like HTML, CSS, JavaScript, React, and MERN stack.
+              </p>
+          </div>
+          
+          <div class="box">
+              <div class="head-icons">
+                <i class="ph ph-paint-brush"></i>
+
+                <span>
+                  <i class="ph ph-arrow-down-right"></i>
+                </span>
+              </div>
+
+              <h3>UX/UI Design</h3>
+              <span id="spacer"></span>
+              <p>
+                Custom mobile apps for Android and iOS using React 
+Native and Expo, designed to provide excellent UI/UX and performance.
+              </p>
+          </div>
+          
+          <div class="box">
+              <div class="head-icons">
+                <i class="ph ph-trend-up"></i>
+
+                <span>
+                  <i class="ph ph-arrow-down-right"></i>
+                </span>
+              </div>
+
+              <h3>SEO Optimization</h3>
+              <span id="spacer"></span>
+              <p>
+                I improve website visibility on search engines with 
+optimized structure, keywords, and performance best practices.
+              </p>
+          </div>
+          
+          <div class="box">
+              <div class="head-icons">
+                <i class="ph ph-palette "></i>
+
+                <span>
+                  <i class="ph ph-arrow-down-right"></i>
+                </span>
+              </div>
+
+              <h3>Graphic Design</h3>
+              <span id="spacer"></span>
+              <p>
+                Offering expert advice and solutions for tech projects, 
+helping individuals and startups with project planning and stack 
+decisions.
+              </p>
+          </div>
+          
+          <div class="box">
+              <div class="head-icons">
+                <i class="ph ph-video"></i>
+
+                <span>
+                  <i class="ph ph-arrow-down-right"></i>
+                </span>
+              </div>
+
+              <h3>Mentorship &amp; Training</h3>
+              <span id="spacer"></span>
+              <p>
+                Personal mentorship for beginners to advanced learners 
+in web development, including live coding sessions and career guidance.
+              </p>
+          </div>
+          
+          <div class="box">
+              <div class="head-icons">
+                <i class="ph ph-camera"></i>
+
+                <span>
+                  <i class="ph ph-arrow-down-right"></i>
+                </span>
+              </div>
+
+              <h3>Photography</h3>
+              <span id="spacer"></span>
+              <p>
+                End-to-end delivery of freelance projects — from 
+planning to deployment — with quality assurance and post-launch support.
+              </p>
+          </div>
+          </div>
+      </section>
+
+      <section id="about" class="content">
+        <div class="sidebar">
+          <h3>Why Hire Me ?</h3>
+          <p>
+            I’m a passionate and experienced MERN stack developer who simplifies
+            complex concepts. I deliver quality mentorship, clear teaching, and
+            reliable websites tailored to client needs with full dedication and
+            care.
+          </p>
+
+          <div class="tabs">
+            <span data-section="experience" class="tab">Experience</span>
+            <span data-section="education" class="tab">Education</span>
+            <span data-section="skills" class="tab active">Skills</span>
+            <span data-section="about-me" class="tab">About Me</span>
+          </div>
+        </div>
+
+        <aside id="experience" class="tab-content">
+          <h2>My <span>Experience</span></h2>
+          <p>
+            Here are some of my professional experiences that showcase my
+            journey, skills, and dedication in web development and
+            collaboration.
+          </p>
+          <div class="experience-list">
+            <div class="experience-box" key="1">
+              <h4>2023 - 2024</h4>
+              <h3>Frontend Developer</h3>
+
+              <div class="company-name">
+                <span></span>
+                <p>Mindstay Technology</p>
+              </div>
+
+              <p>Built responsive and optimized UIs using React.js and 
+Tailwind CSS. Collaborated with backend teams to integrate APIs and 
+improve user experience.</p>
+            </div>
+        
+            <div class="experience-box" key="2">
+              <h4>2022 - 2023</h4>
+              <h3>MERN Stack Intern</h3>
+
+              <div class="company-name">
+                <span></span>
+                <p>TechNova Solutions</p>
+              </div>
+
+              <p>Worked on full-stack web applications using the MERN 
+stack. Gained hands-on experience in authentication, REST APIs, and 
+MongoDB schemas.</p>
+            </div>
+        
+            <div class="experience-box" key="3">
+              <h4>2021 - 2022</h4>
+              <h3>Freelance Web Developer</h3>
+
+              <div class="company-name">
+                <span></span>
+                <p>Self-Employed</p>
+              </div>
+
+              <p>Developed custom websites for local businesses using 
+HTML, CSS, JavaScript, and WordPress. Focused on performance, SEO, and 
+mobile-first design.</p>
+            </div>
+        </div>
+        </aside>
+
+        <aside id="education" class="tab-content">
+          <h2>My <span>Education</span></h2>
+          <p>
+            Here are my educational qualifications that have built a strong
+            foundation in technology, problem-solving, and continuous learning
+            in web development.
+          </p>
+          <div class="education-list">
+            <div class="experience-box" key="1">
+              <h4>2020 - 2023</h4>
+              <h3>Bachelor of Computer Applications (BCA)</h3>
+
+              <div class="company-name">
+                <span></span>
+                <p>FAST University, Lahore</p>
+              </div>
+
+              <p>Studied core subjects like Data Structures, Web 
+Development, and Operating Systems. Built multiple academic projects 
+using JavaScript and the MERN stack.</p>
+            </div>
+        
+            <div class="experience-box" key="2">
+              <h4>2018 - 2020</h4>
+              <h3>Higher Secondary Education (HSC - Science)</h3>
+
+              <div class="company-name">
+                <span></span>
+                <p>FAST NUCES Lahore</p>
+              </div>
+
+              <p>Focused on Physics, Chemistry, and Mathematics. Developed a strong foundation in logical thinking and problem-solving.</p>
+            </div>
+        
+            <div class="experience-box" key="3">
+              <h4>2016 - 2018</h4>
+              <h3>Secondary School Certificate (SSC)</h3>
+
+              <div class="company-name">
+                <span></span>
+                <p>Memon College Of Education</p>
+              </div>
+
+              <p>Completed basic schooling with distinction. Actively participated in computer clubs and tech-related events.</p>
+            </div>
+        </div>
+        </aside>
+
+        <aside id="skills" class="tab-content active">
+          <h2>My <span>Skills</span></h2>
+          <p>
+            Here are the key skills I’ve mastered through hands-on experience,
+            enabling me to build high-quality, scalable, and responsive web
+            applications.
+          </p>
+          <div class="skill-list">
+            <div class="skill-box" key="1">
+              <img src="assets/html.png" alt="HTML - Hyper Text Markup Language" title="HTML - Hyper Text Markup Language" loading="lazy">
+            </div>
+        
+            <div class="skill-box" key="2">
+              <img src="assets/css.png" alt="CSS - Cascading Style Sheet" title="CSS - Cascading Style Sheet" loading="lazy">
+            </div>
+        
+            <div class="skill-box" key="3">
+              <img src="assets/js.png" alt="JavaScript" title="JavaScript" loading="lazy">
+            </div>
+        
+            <div class="skill-box" key="4">
+              <img src="assets/mongodb.png" alt="MongoDB" title="MongoDB" loading="lazy">
+            </div>
+        
+            <div class="skill-box" key="5">
+              <img src="assets/bootstrap.png" alt="Bootstrap" title="Bootstrap" loading="lazy">
+            </div>
+        
+            <div class="skill-box" key="6">
+              <img src="assets/node.png" alt="Node JS" title="Node JS" loading="lazy">
+            </div>
+        
+            <div class="skill-box" key="7">
+              <img src="assets/react.png" alt="React JS" title="React JS" loading="lazy">
+            </div>
+        </div>
+        </aside>
+
+        <aside id="about-me" class="tab-content">
+          <h2>About <span>Me</span></h2>
+          <p>
+            I'm a passionate developer dedicated to building impactful digital
+            experiences, blending creativity and code to solve real-world
+            problems efficiently and effectively.
+          </p>
+          <div class="my-info"></div>
+        </aside>
+      </section>
+
+      <section id="projects" class="content">
+        <div class="project">
+        <div class="project-info">
+            <h3>01</h3>
+            <h4>FullStack Thread Clone</h4>
+            <p>
+            I built a high-performance, real-time social media application modeled after Threads, featuring seamless user authentication, dynamic post creation with image uploads, instant liking and commenting, and a responsive mobile-first interface
+            </p>
+            <div class="tech-stack">
+                <span key="0">MongoDB</span>,<span key="1">Express</span>,<span key="2">React</span>,<span key="3">Node</span>
+            </div>       
+            <hr>
+            <div class="links">
+              <a href="#">
+                <i class="ph ph-arrow-right"></i>
+              </a>
+              <a href="#">
+                <i class="ph ph-github-logo"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="carousel">
+            <img src="assets/project1.webp" alt="FullStack Thread Clone">
+
+            <div class="arrows">
+              <a href="#" id="previous" class="disabled-btn">
+                <i class="ph ph-caret-left"></i>
+              </a>
+              <a href="#" id="next" class="">
+                <i class="ph ph-caret-right"></i>
+              </a>
+            </div>
+          </div>
+  </div>
+      </section>
+
+      <section id="contact" class="content">
+        <div class="contact-info">
+          <h2>Let`s Work <span>Together.</span></h2>
+          <p>
+            Have a project in mind or just want to say hello? Feel free to reach out anytime. I'm always open to discussing new ideas, collaborations, or opportunities!
+          </p>
+          <div class="contact-media">
+    <div class="media" key="1">
+        <span>
+            <i class="ph ph-phone-call"></i>
+        </span>
+
+        <div class="contact-value">
+            <p>Phone</p>
+            <a href="tel:+923054603426">+923054603426</a>
+        </div>
+    </div>
+    
+    <div class="media" key="2">
+        <span>
+            <i class="ph ph-envelope"></i>
+        </span>
+
+        <div class="contact-value">
+            <p>E-Mail</p>
+            <a href="mailto:umar.shahdadpur@gmail.com">umar.shahdadpur@gmail.com</a>
+        </div>
+    </div>
+    
+    <div class="media" key="3">
+        <span>
+            <i class="ph ph-map-pin-area"></i>
+        </span>
+
+        <div class="contact-value">
+            <p>Country</p>
+            <a href="#">Pakistan</a>
+        </div>
+    </div>
+    </div>
+        </div>
+
+        <form action="#" id="contact-form">
+          <fieldset>
+            <legend>
+              <span>Contact</span>
+              Me !
+            </legend>
+
+            <div class="fields">
+              <div>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" required="">
+              </div>
+
+              <div>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="john@gmail.com" required="">
+              </div>
+
+              <div>
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone" placeholder="+92 3054603426" required="">
+              </div>
+
+              <div>
+                <label for="message">Message:</label>
+                <textarea name="message" id="message" cols="30" rows="5" placeholder="Hi Muhammad Umar!" required=""></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="btn" id="send-msg">
+              Send Message
+            </button>
+          </fieldset>
+        </form>
+      </section>
+    </div>
+
+    <!-- JavaScript Scripts -->
+    <script type="module" src="assets/script.js" defer="defer"></script>
+    <script type="module" src="assets/about.js" defer="defer"></script>
+    <script type="module" src="assets/project.js" defer="defer"></script>
+    <script type="module" src="assets/contact.js" defer="defer"></script>
+
+    <!-- EmailJS Integration -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript">
+      (function () {
+        // REPLACE WITH YOUR EMAILJS PUBLIC KEY
+        emailjs.init("h4XDElFJ41moWoTJ8");
+      })();
+    </script>
+    <script type="text/javascript" src="assets/toastify-js"></script>
+  </body>
+</html>
